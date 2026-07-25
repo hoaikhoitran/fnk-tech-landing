@@ -1,9 +1,9 @@
 {
-  "name": "natura-museum-landing",
+  "name": "hoai-khoi-tran-landing",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Landing page bảo tàng lịch sử tự nhiên - React 19 + Vite 6 + Tailwind 4 + Motion",
+  "description": "Personal contact landing page for a web and landing page developer — React 19 + Vite 6 + Tailwind 4",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -12,8 +12,6 @@
   },
   "dependencies": {
     "clsx": "^2.1.1",
-    "lucide-react": "^0.469.0",
-    "motion": "^11.18.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tailwind-merge": "^3.0.1"
