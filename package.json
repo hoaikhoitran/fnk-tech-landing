@@ -1,9 +1,9 @@
 {
-  "name": "hoai-khoi-tran-landing",
+  "name": "foldcraft-landing",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Personal contact landing page for a web and landing page developer — React 19 + Vite 6 + Tailwind 4",
+  "description": "Foldcraft creative studio hero landing page — React 19 + Vite 6 + Tailwind 4",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -11,10 +11,8 @@
     "typecheck": "tsc -b"
   },
   "dependencies": {
-    "clsx": "^2.1.1",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "tailwind-merge": "^3.0.1"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
